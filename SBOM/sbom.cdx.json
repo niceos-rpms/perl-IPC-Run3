@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/IPC::Run3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl OR GPL-1.0-or-later"
+          }
+        }
+      ],
+      "name": "perl-IPC-Run3",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-IPC-Run3"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.049-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6faddd765b7a27f5c73627936f3531d47a01f2f61b6a6386b596466c30df9cb1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ea4743b5f139fbba03a699a711f5d10dc702f27cd9e03c72d1c4151f7876a58c"
+        }
+      ],
+      "purl": "pkg:rpm/perl-IPC-Run3@0.049-1",
+      "type": "library",
+      "version": "0.049-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9d048ae7b9ae63871bae976ba01e081d887392d904e5d48b04e22d35ed22011a"
+        }
+      ],
+      "name": "IPC-Run3-0.049.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.cpan.org/authors/id/R/RJ/RJBS/IPC-Run3-0.049.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "IPC-Run3-0.049.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/IPC::Run3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl OR GPL-1.0-or-later"
+          }
+        }
+      ],
+      "name": "perl-IPC-Run3",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-IPC-Run3"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.049-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6faddd765b7a27f5c73627936f3531d47a01f2f61b6a6386b596466c30df9cb1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ea4743b5f139fbba03a699a711f5d10dc702f27cd9e03c72d1c4151f7876a58c"
+        }
+      ],
+      "purl": "pkg:rpm/perl-IPC-Run3@0.049-1",
+      "type": "library",
+      "version": "0.049-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

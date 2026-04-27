@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "IPC-Run3-0.049.tar.gz",
+      "gost12": "a67ce6520d66ad98ba311136d9b4c0afa4f7e4c49ff8b59c170d9f1257abd94f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "IPC-Run3-0.049.tar.gz",
+      "remote_url": "https://www.cpan.org/authors/id/R/RJ/RJBS/IPC-Run3-0.049.tar.gz",
+      "sha256": "9d048ae7b9ae63871bae976ba01e081d887392d904e5d48b04e22d35ed22011a",
+      "size": 20660,
+      "token": "https://www.cpan.org/authors/id/R/RJ/RJBS/IPC-Run3-0.049.tar.gz",
+      "wanted": "IPC-Run3-0.049.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-IPC-Run3",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.049-1",
+    "name": "perl-IPC-Run3",
+    "release": "1",
+    "version": "0.049"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-IPC-Run3.spec",
+    "gost12": "c0a38226c4ca70d89c81504b752f3b4af8e57c4518f5bd3070ea59bc0d496c29",
+    "preprocessed_sha256": "fbce4ef227f2b8ba54a7b5ecdd77465042490e541e0f31ce81cbc0d40d2602a1",
+    "sha256": "6faddd765b7a27f5c73627936f3531d47a01f2f61b6a6386b596466c30df9cb1"
+  }
+}

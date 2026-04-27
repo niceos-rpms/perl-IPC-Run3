@@ -1,0 +1,99 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-ipc-run3:perl-ipc-run3:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)"
+    ],
+    "Requires": [
+      "perl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-IPC-Run3@0.049-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ea4743b5f139fbba03a699a711f5d10dc702f27cd9e03c72d1c4151f7876a58c",
+  "metadata_format": 2,
+  "package_dir": "perl-IPC-Run3",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-IPC-Run3.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "IPC-Run3-0.049.tar.gz",
+        "gost12": "a67ce6520d66ad98ba311136d9b4c0afa4f7e4c49ff8b59c170d9f1257abd94f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "IPC-Run3-0.049.tar.gz",
+        "remote_url": "https://www.cpan.org/authors/id/R/RJ/RJBS/IPC-Run3-0.049.tar.gz",
+        "sha256": "9d048ae7b9ae63871bae976ba01e081d887392d904e5d48b04e22d35ed22011a",
+        "size": 20660,
+        "token": "https://www.cpan.org/authors/id/R/RJ/RJBS/IPC-Run3-0.049.tar.gz",
+        "wanted": "IPC-Run3-0.049.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.049-1",
+    "gost12": "c0a38226c4ca70d89c81504b752f3b4af8e57c4518f5bd3070ea59bc0d496c29",
+    "license": "Artistic-1.0-Perl OR GPL-1.0-or-later",
+    "name_tag": "perl-IPC-Run3",
+    "preprocessed_sha256": "fbce4ef227f2b8ba54a7b5ecdd77465042490e541e0f31ce81cbc0d40d2602a1",
+    "release": "1",
+    "sha256": "6faddd765b7a27f5c73627936f3531d47a01f2f61b6a6386b596466c30df9cb1",
+    "summary": "Perl module for running a subprocess with redirected stdin/stdout/stderr",
+    "url": "https://metacpan.org/pod/IPC::Run3",
+    "version": "0.049"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "metacpan.org",
+      "www.cpan.org"
+    ]
+  }
+}
